@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: white;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+/* NAVBAR */
+.topnav {
+  display: flex;
+  justify-content: center;
+  gap: 300px;
+  list-style: none;
+  margin: 20px auto;
+  padding: 12px 25px;
+  width: 90%;
+  background: rgba(20,20,20,0.75);
+  border-radius: 50px;
+}
+
+.topnav a {
+  text-decoration: none;
+  color: #fff;
+  padding: 8px 12px;
+}
+
+.topnav a:hover {
+  color: #ff4d00;
+}
+
+/* ABOUT */
+.bean {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 11%;
+  flex-wrap: wrap;
+}
+
+.bean-text {
+  max-width: 900px;
+  min-height: 40vh;
+
+  background-color: rgb(0, 0, 0);
+  width: 900px;
+  border: 5px solid rgb(116, 62, 55);
+  padding: 10px;
+  margin: 20px;
+  border-radius: 20px;
+}
+
+.bean-text h4 {
+    font-size: 25px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+.bean-text h1 {
+  font-size: 50px;
+  color: #ff4d00;
+}
+
+.bean-text p {
+  margin-top: 10px;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+.bean-text h4 {
+    font-size: 25px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+.bean-text p {
+  margin-top: 20px;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+.bean-image img {
+  width: 450px;
+  border-radius: 20px;
+}
+
+/* SECTION TITLES */
+h2 {
+  text-align: center;
+  margin: 40px 0;
+  font-size: 35px;
+}
+
+/* ===== HOBBIES ===== */
+.hobby-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  padding: 0 10%;
+}
+
+.hobby-card {
+  background: #111;
+  padding: 10px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.hobby-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255,77,0,0.3);
+}
+
+.hobby-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+
+  background-color: rgb(0, 0, 0);
+  border: 5px solid rgb(116, 62, 55);
+  padding: 0px;
+  margin: 0px;
+}
+
+/* ===== SITES ===== */
+.site-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 100px;
+  padding: 0 10%;
+}
+
+.site-card {
+  background: #111;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.site-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255,77,0,0.3);
+}
+
+.site-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+
+  background-color: rgb(0, 0, 0);
+  border: 5px solid rgb(116, 62, 55);
+  padding: 0px;
+  margin: 0px;
+}
+
+.site-card a {
+  text-decoration: none;
+  color: #ff4d00;
+  font-weight: bold;
+}
+
+/* CONTACT */
+.contact p {
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin: 30px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 10px) {
+  .hobby-container {
+    grid-template-columns: 1fr;
+  }
+
+  .site-container {
+    grid-template-columns: 1fr;
+  }
+
+  .bean {
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>My Personal Website</h1>
+</header>
+
+<!-- NAVBAR -->
+<ul class="topnav">
+  <li><a href="#about">About</a></li>
+  <li><a href="#hobbies">Hobbies</a></li>
+  <li><a href="#sites">Websites</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul>
+
+<!-- ABOUT SECTION -->
+<section class="bean" id="about">
+  <div class="bean-text">
+    <h4>My Name</h4>
+    <h1>Alvin H. Figueroa Jr.</h1>
+    <p>
+      I am currently studying at National University Manila, taking BSIT-MWA, and I am a 2nd-year college student. I choose I.T. because I want to a programmer and cybersecurity in the future. I describe myself as playful, calm, friendly person and like doing random physical activities.
+    </p>
+    <h4>Skills</h4>
+     <p>
+      JAVA, CSS
+    </p>
+
+  </div>
+
+  <div class="bean-image">
+    <img src="ako.jpg">
+  </div>
+</section>
+
+<!-- HOBBIES -->
+<h2 id="hobbies">Hobbies</h2>
+
+<div class="hobby-container">
+
+  <div class="hobby-card">
+    <img src="friends.jpg">
+    <p>Hang Out With Friends</p>
+  </div>
+
+  <div class="hobby-card">
+    <img src="gaming.jpg">
+    <p>Playing Online Games</p>
+  </div>
+
+  <div class="hobby-card">
+    <img src="motor.jpg">
+    <p>Motor Meet-ups</p>
+  </div>
+
+  <div class="hobby-card">
+    <img src="anime.jpg">
+    <p>Watching Anime</p>
+  </div>
+
+</div>
+
+<!-- SITES -->
+<h2 id="sites">Favorite Websites</h2>
+
+<div class="site-container">
+
+  <div class="site-card">
+    <img src="anikai.png">
+    <a href="https://anikai.to/">Animekai</a>
+  </div>
+
+  <div class="site-card">
+    <img src="YT.png">
+    <a href="https://youtube.com">YouTube</a>
+  </div>
+
+  <div class="site-card">
+    <img src="R.png">
+    <a href="https://roblox.com">Roblox</a>
+  </div>
+
+</div>
+
+<!-- CONTACT -->
+<h2 id="contact">Contact</h2>
+
+<div class="contact">
+  <p>Email: alvinfigueroa0115@gmail.com</p>
+  <p>Phone: 09123456789</p>
+</div>
+
+<footer>
+  <p>© 2026 Alvin H. Figueroa Jr.</p>
+</footer>
+
+</body>
+</html>
+
